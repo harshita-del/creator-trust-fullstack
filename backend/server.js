@@ -17,7 +17,6 @@ const leadRoutes = require('./routes/leads');
 const statsRoutes = require('./routes/stats');
 
 const app = express();
-const app = express();
 app.set('trust proxy', 1);
 const PORT = process.env.PORT || 5000;
 
